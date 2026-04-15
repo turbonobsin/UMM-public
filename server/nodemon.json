@@ -1,0 +1,8 @@
+{
+    "watch": [
+        "src"
+    ],
+    "ext": "ts",
+    "exec": "vite-node src/index.ts",
+    "legacyWatch": true
+}

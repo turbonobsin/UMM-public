@@ -1,0 +1,102 @@
+body-old{
+    /* bg */
+    --bg-900:#000;
+    --bg-800:#121212;
+    --bg-700:#181818;
+    --bg-400:#444;
+    --bg-100:#f0f0f0;
+    
+    /* text */
+    --text-100:#f0f0f0;
+    --text-200:#ddd;
+    --text-400:#444;
+    --text-900:#111;
+
+    /* page */
+    --bg-header:var(--bg-900);
+    /* --bg:var(--bg-900); */
+    --bg:#130000;
+    /* --bg-card:var(--bg-800); */
+    --bg-card:#251011;
+    
+    /* bluer */
+    /* --bg:#001013; */
+    /* --bg-card:#112025; */
+
+    /* --bg:darkslateblue; */
+    /* --bg-card:hotpink; */
+
+    /* --border-card:var(--bg-400); */
+    --border-card:#523F3F;
+
+    --text:var(--text-100);
+    --text-dim:var(--text-400);
+
+    /* --sel-bg:rgba(128,128,255,0.5); */
+    --sel-bg:rgba(30, 144, 255, 0.3);
+
+    --sel-card-bg:#233659;
+    --sel-card-on:#19263F;
+
+    --lighten:rgba(255,255,255,0.1);
+
+    /*  */
+    color-scheme:dark;
+
+    /* cerise */
+    /* claret */
+    /* coral */
+    /* background-color:cerise; */
+}
+
+html-old.themestyle-light body{
+    /* tmp light theme */
+    --bg-100:#000;
+    --bg-400:#121212;
+    --bg-700:#181818;
+    /* --bg-800:#ccc; */
+    --bg-800:#ddd;
+    --bg-900:#f0f0f0;
+    
+    /* text */
+    --text-900:#f0f0f0;
+    --text-400:#ddd;
+    --text-200:#444;
+    --text-100:#111;
+
+    --bg:var(--bg-800);
+    --bg-card:var(--bg-900);
+    --border-card:lightgray;
+    --sel-card-bg:whitesmoke;
+    --sel-card-on:gainsboro;
+
+    --lighten:rgba(0,0,0,0.1);
+
+    color-scheme:light;
+
+    --f-inv:invert(1) hue-rotate(180deg);
+
+    &{
+        .part{
+            filter:var(--f-inv);
+            /* --c2:rgb(from var(--col) calc(255 - r) calc(255 - g) calc(255 - b)); */
+            /* color:hsl(from var(--c2) calc(180 + h) s l); */
+            /* color:hsl(from var(--col) calc(h) s l); */
+        }
+        .fake-cursor{
+            /* filter:var(--f-inv); */
+        }
+    }
+}
+
+/* nce longer to text for wr [on(5)] [ger to t(6)] [ext fo(7)] [r wr(8)] apping!(9) */
+/* [part1(0)] [part16(1)] [*(2)] [part3...(3)] [nce longer to text for wr(4)] [ger to t(5)] apping!(6) */
+/* [part1(0)] [part16(1)] [*(2)] [part3...(3)] [nce lon(4)] [ger to t(5)] apping!(6) */
+
+/* nce longer to text for wr [ng(5)] [er to t(6)] [ext for wr(7)] [ext fo(8)] [r wr(9)] apping!(10) */
+/* nce longer to text for wr [er to t(6)] [ext for wr(7)] apping!(8) */
+
+/* -- */
+/* [part1(0)] [part1U(1)] [*(2)] [part3...(3)] [nce longer to text for wr(4)] [apping!(5)] */ /* initial */
+/* [part1(0)] [part1U(1)] [*(2)] [part3...(3)] [nce longer to text for wr(4)] [ng(5)] [er to t(6)] [ext for wr(7)] [ext fo(8)] [r wr(9)] [apping!(10)] */
+/* [part1(0)] [part1U(1)] [*(2)] [part3...(3)] [nce long(4)] [er to t(5)] [ext for wr(6)] [apping!(7)] */

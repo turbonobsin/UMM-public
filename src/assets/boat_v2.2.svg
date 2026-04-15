@@ -1,0 +1,52 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Soft shadow -->
+  <ellipse cx="64" cy="92" rx="32" ry="8" fill="#000" opacity="0.10"/>
+
+  <!-- Hull (rounded) -->
+  <path
+    d="M24 70C24 70 40 90 64 90C88 90 104 70 104 70"
+    fill="#FFFFFF"
+    stroke="#D3D3E0"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Left fold -->
+  <path
+    d="M24 70L48 52L64 70L40 88L24 70Z"
+    fill="#FFFFFF"
+    stroke="#D3D3E0"
+    stroke-width="3"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  />
+
+  <!-- Right fold -->
+  <path
+    d="M104 70L80 52L64 70L88 88L104 70Z"
+    fill="#FFFFFF"
+    stroke="#D3D3E0"
+    stroke-width="3"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  />
+
+  <!-- Center sail (slightly rounded) -->
+  <path
+    d="M48 52L64 34L80 52"
+    fill="#FFFFFF"
+    stroke="#D3D3E0"
+    stroke-width="3"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  />
+
+  <!-- Inner crease -->
+  <path
+    d="M64 34V70"
+    stroke="#E5E5F0"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>

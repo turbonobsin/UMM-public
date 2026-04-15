@@ -1,0 +1,62 @@
+<svg
+  viewBox="0 0 512 512"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Soft floating shadow -->
+  <ellipse
+    cx="256"
+    cy="340"
+    rx="150"
+    ry="32"
+    fill="#000000"
+    opacity="0.12"
+  />
+
+  <!-- Hull (slightly trapezoidal for subtle perspective skew) -->
+  <path
+    d="M80 280 L176 340 H336 L432 280"
+    fill="#FFFFFF"
+    stroke="#D8CFC4"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Left outer fold -->
+  <path
+    d="M80 280 L176 220 L256 280 L176 340 L80 280Z"
+    fill="#FFFFFF"
+    stroke="#D8CFC4"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Right outer fold -->
+  <path
+    d="M432 280 L336 220 L256 280 L336 340 L432 280Z"
+    fill="#FFFFFF"
+    stroke="#D8CFC4"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Center sail (slightly taller for balance) -->
+  <path
+    d="M176 220 L256 140 L336 220 L256 280 L176 220Z"
+    fill="#FFFFFF"
+    stroke="#D8CFC4"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner crease -->
+  <path
+    d="M256 140 V 280"
+    stroke="#E5DBD0"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+</svg>

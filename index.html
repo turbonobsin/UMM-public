@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- <html lang="" class="themestyle-light"> -->
+<html lang="" class="root" data-theme="default-light">
+	<head>
+		<meta charset="UTF-8">
+		<!-- <link rel="icon" href="/favicon.ico"> -->
+		<link rel="icon" href="/logo_filled.svg">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>UMM</title>
+		<link rel="stylesheet" href="/src/themes/themes.css">
+		<script>
+			(()=>{
+				const theme = localStorage.getItem("editor-theme");
+				if(theme){
+					let [id,mode] = theme.split("-",2);
+					document.documentElement.setAttribute("data-theme",theme);
+					document.documentElement.setAttribute("data-theme-style",mode ? "dark" : "light");
+				}
+			})();
+		</script>
+	</head>
+	<body>
+		<div id="app"></div>
+		<script type="module" src="/src/main.ts"></script>
+	</body>
+</html>

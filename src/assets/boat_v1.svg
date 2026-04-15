@@ -1,0 +1,71 @@
+<svg
+  width="128"
+  height="128"
+  viewBox="0 0 128 128"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Background (optional, remove if you want transparent) -->
+  <!-- <rect
+    x="0"
+    y="0"
+    width="128"
+    height="128"
+    rx="28"
+    fill="#F7F7FA"
+  /> -->
+
+  <!-- Shadow under boat -->
+  <ellipse
+    cx="64"
+    cy="88"
+    rx="32"
+    ry="8"
+    fill="#E3E3EC"
+    opacity="0.55"
+  />
+
+  <!-- Boat base -->
+  <path
+    d="M24 72L40 88H88L104 72"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Left fold -->
+  <path
+    d="M24 72L52 52L64 72L40 88L24 72Z"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Right fold -->
+  <path
+    d="M104 72L76 52L64 72L88 88L104 72Z"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Center sail / crease -->
+  <path
+    d="M52 52L64 32L76 52"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner crease line -->
+  <path
+    d="M64 32V72"
+    stroke="#E0E0EA"
+    stroke-width="1.8"
+    stroke-linecap="round"
+  />
+</svg>

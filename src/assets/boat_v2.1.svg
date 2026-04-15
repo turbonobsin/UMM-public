@@ -1,0 +1,48 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Soft shadow -->
+  <ellipse cx="64" cy="92" rx="36" ry="9" fill="#000" opacity="0.10"/>
+
+  <!-- Base line -->
+  <path
+    d="M18 72L64 92L110 72"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Left outer triangle -->
+  <path
+    d="M18 72L40 52L64 72L18 72Z"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Right outer triangle -->
+  <path
+    d="M110 72L88 52L64 72L110 72Z"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Center triangle (sail) -->
+  <path
+    d="M40 52L64 30L88 52L64 72L40 52Z"
+    fill="#FFFFFF"
+    stroke="#D0D0DC"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner crease -->
+  <path
+    d="M64 30V72"
+    stroke="#E2E2EC"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>
